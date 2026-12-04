@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0-beta",
-  "versionCode": 3,
-  "apk": "https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-1.2.0-beta.apk",
+  "version": "1.3.0-beta",
+  "versionCode": 4,
+  "apk": "https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-1.3.0-beta.apk",
   "obligatoria": false,
-  "notas": "Beta: TV en vivo con destacado y canales por categoría, Guía, lista de canales lateral, opciones de idioma de audio, subtítulos y reproductor por canal. Películas y Series vienen ocultas (se activan en Ajustes)."
+  "notas": "Beta: pregunta TV o celular al iniciar, categorías corregidas, lista de canales lateral en el reproductor, opciones de audio/subtítulos y reproductor por canal, buscar actualizaciones en Ajustes, licencia firmada y protección contra modificación de la app."
 }

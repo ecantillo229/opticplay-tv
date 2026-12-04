@@ -4,13 +4,13 @@ App de televisión para Android TV y celular (horizontal). Versión **beta**.
 
 ## Descargar
 
-[OpticPlay TV 1.2.0 beta (APK)](https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-1.2.0-beta.apk)
+[OpticPlay TV 1.3.0 beta (APK)](https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-1.3.0-beta.apk)
 
 ## Archivos de control
 
 | Archivo | Para qué sirve |
 | --- | --- |
-| `licencia.json` | `"estado": "activa"` o `"inactiva"`. Con `inactiva`, la app se bloquea en todos los equipos (código LIC-01). La app revisa al abrir y cada 6 horas; sin conexión sigue funcionando hasta 7 días. |
+| `licencia.json` | **Va firmado digitalmente** con una llave que solo tiene el desarrollador; la app rechaza cualquier licencia sin esa firma.  `"estado": "activa"` o `"inactiva"`. Con `inactiva`, la app se bloquea en todos los equipos (código LIC-01). La app revisa al abrir y cada 6 horas; sin conexión sigue funcionando hasta 7 días. |
 | `version.json` | Última versión publicada. Si `versionCode` es mayor que la instalada, la app ofrece actualizar. Con `"obligatoria": true` no deja seguir sin actualizar. |
 
 ## Publicar una versión nueva

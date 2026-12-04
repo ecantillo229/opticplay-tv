@@ -1,4 +1,8 @@
 {
-  "estado": "activa",
-  "mensaje": "Cambia \"activa\" por \"inactiva\" para desactivar la app en todos los equipos."
+  "datos": {
+    "estado": "activa",
+    "operador": "OpticPlay TV",
+    "emitido": "2026-12-04"
+  },
+  "firma": "wwszS83kz6D3v2XVvyAq2dSAnNYula7ZXKqBQkLLerUdNua2zvQ0s8erCJbzk4H7uxwgfX2aQ6EWGXSXqTzqQw=="
 }
