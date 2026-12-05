@@ -4,7 +4,7 @@ App de televisión para Android TV y celular (horizontal). Versión **beta**.
 
 ## Descargar
 
-[OpticPlay TV 1.3.0 beta (APK)](https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-1.3.0-beta.apk)
+[OpticPlay TV 1.4.0 beta (APK)](https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-1.4.0-beta.apk)
 
 ## Archivos de control
 
