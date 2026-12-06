@@ -1,7 +1,20 @@
 {
+  "versionCode": 7,
+  "versionName": "2.0",
+  "apk": "https://raw.githubusercontent.com/ecantillo229/opticplay-tv/main/apk/OpticPlay-TV-2.0.apk",
   "version": "2.0",
-  "versionCode": 6,
-  "apk": "https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-2.0.apk",
   "obligatoria": false,
-  "notas": "Versión 2: modo Televisor/Celular en Ajustes (en Celular aparecen botones táctiles en el reproductor) y avisos de facturación en modo Local (días 27, 3 y 6). Mantiene control parental, pantalla de suspendido, licencia y actualizador."
+  "force": false,
+  "notes": "Novedades:\n• App reconstruida: ahora es la versión completa (TV en vivo, reproductor VLC con cambio automático, buscar canal, favoritos, idioma y subtítulos, control parental con PIN).\n• Diseño OpticPlay (azul, Montserrat).\n• Licencia remota.",
+  "history": [
+    {
+      "versionCode": 7,
+      "versionName": "2.0",
+      "changes": [
+        "App reconstruida sobre el motor completo (VLC, favoritos, buscar, idiomas, control parental)",
+        "Diseño OpticPlay azul con Montserrat",
+        "Licencia remota firmada"
+      ]
+    }
+  ]
 }
