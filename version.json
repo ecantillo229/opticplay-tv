@@ -1,12 +1,23 @@
 {
-  "versionCode": 8,
-  "versionName": "2.1",
-  "apk": "https://raw.githubusercontent.com/ecantillo229/opticplay-tv/main/apk/OpticPlay-TV-2.1.apk",
-  "version": "2.1",
+  "versionCode": 9,
+  "versionName": "2.1.1",
+  "apk": "https://raw.githubusercontent.com/ecantillo229/opticplay-tv/main/apk/OpticPlay-TV-2.1.1.apk",
+  "version": "2.1.1",
   "obligatoria": false,
   "force": false,
-  "notes": "Novedades:\n• Modo Local (entra solo en la red del proveedor), avisos de facturación y pantalla de servicio suspendido.\n• Buscar canal, favoritos, idioma y subtítulos, control parental con PIN.\n• Reproductor VLC con cambio automático.\n• Diseño OpticPlay (azul, Montserrat).",
+  "notes": "Novedades 2.1.1:\n• Logo de OpticPlay en la pantalla de inicio de sesión.\n• Hora en formato de 12 horas (a. m./p. m.).\n• Modo Local siempre disponible en el inicio.\n• En las opciones del canal ya puedes elegir el reproductor (VLC / Android / Web) por canal.\n• El logo de marca de agua sobre los canales ahora está animado en bucle.",
   "history": [
+    {
+      "versionCode": 9,
+      "versionName": "2.1.1",
+      "changes": [
+        "Logo de OpticPlay en la pantalla de inicio de sesión",
+        "Hora en formato de 12 horas (a. m./p. m.)",
+        "Modo Local siempre disponible en el inicio",
+        "Selección de reproductor por canal en las opciones del canal",
+        "Marca de agua animada en bucle sobre los canales"
+      ]
+    },
     {
       "versionCode": 8,
       "versionName": "2.1",
