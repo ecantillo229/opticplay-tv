@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0-beta",
-  "versionCode": 5,
-  "apk": "https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-1.4.0-beta.apk",
+  "version": "2.0",
+  "versionCode": 6,
+  "apk": "https://github.com/ecantillo229/opticplay-tv/raw/main/apk/OpticPlay-TV-2.0.apk",
   "obligatoria": false,
-  "notas": "Beta: ícono con el logo 3D, VLC como reproductor por defecto y nombres de idioma de audio y subtítulos corregidos."
+  "notas": "Versión 2: modo Televisor/Celular en Ajustes (en Celular aparecen botones táctiles en el reproductor) y avisos de facturación en modo Local (días 27, 3 y 6). Mantiene control parental, pantalla de suspendido, licencia y actualizador."
 }
