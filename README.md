@@ -1,10 +1,10 @@
 # OpticPlay TV
 
-App de televisión IPTV para Android (móvil y TV). Versión **2.0**.
+App de televisión IPTV para Android (móvil y TV). Versión **2.1**.
 
 ## Descargar
 
-[OpticPlay TV 2.0 (APK)](https://raw.githubusercontent.com/ecantillo229/opticplay-tv/main/apk/OpticPlay-TV-2.0.apk)
+[OpticPlay TV 2.1 (APK)](https://raw.githubusercontent.com/ecantillo229/opticplay-tv/main/apk/OpticPlay-TV-2.1.apk)
 
 ## Archivos de control
 
