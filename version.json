@@ -1,26 +1,49 @@
 {
-  "versionCode": 11,
-  "versionName": "2.1.3",
-  "apk": "https://raw.githubusercontent.com/ecantillo229/opticplay-tv/main/apk/OpticPlay-TV-2.1.3.apk",
-  "version": "2.1.3",
+  "versionCode": 12,
+  "versionName": "2.1.4",
+  "apk": "https://raw.githubusercontent.com/ecantillo229/opticplay-tv/main/apk/OpticPlay-TV-2.1.4.apk",
+  "version": "2.1.4",
   "obligatoria": false,
   "force": false,
-  "notes": "Novedades 2.1.3:\n• Logo PLANO en el inicio de sesión (panel a la izquierda) y en la marca de agua.\n• Marca de agua sobre los canales: el símbolo de play queda fijo y, cada cierto tiempo, el texto aparece deslizándose suavemente (animación lenta), en bucle.\n• Hora en 12 horas, modo Local siempre disponible y selección de reproductor por canal.",
+  "notes": "Novedades 2.1.4:\n• Marca de agua mas lenta: el simbolo de play reposa en la esquina derecha y el texto OpticPlay TV entra deslizandose, quedando visible la mayor parte del tiempo, en bucle.\n• Login con logo plano, hora 12 h, modo Local siempre, reproductor por canal.",
   "history": [
-    { "versionCode": 11, "versionName": "2.1.3", "changes": [
+    {
+      "versionCode": 12,
+      "versionName": "2.1.4",
+      "changes": [
+        "Marca de agua (animacion Deslizar, mas lenta): el simbolo reposa en la esquina derecha y el texto OpticPlay TV entra deslizandose y queda visible la mayor parte del tiempo"
+      ]
+    },
+    {
+      "versionCode": 11,
+      "versionName": "2.1.3",
+      "changes": [
         "Logo plano en login y en la marca de agua",
         "Marca de agua lenta y suave: símbolo fijo + texto que se desliza, en bucle"
-    ]},
-    { "versionCode": 10, "versionName": "2.1.2", "changes": [
+      ]
+    },
+    {
+      "versionCode": 10,
+      "versionName": "2.1.2",
+      "changes": [
         "Inicio de sesión con logo y lema (usa el espacio izquierdo en TV)",
         "Marca de agua: símbolo y luego el logo completo, en bucle",
         "Hora 12 h, modo Local siempre visible, reproductor por canal"
-    ]},
-    { "versionCode": 9, "versionName": "2.1.1", "changes": [
+      ]
+    },
+    {
+      "versionCode": 9,
+      "versionName": "2.1.1",
+      "changes": [
         "Logo en el inicio de sesión, hora 12 h, modo Local siempre, reproductor por canal, marca de agua animada"
-    ]},
-    { "versionCode": 8, "versionName": "2.1", "changes": [
+      ]
+    },
+    {
+      "versionCode": 8,
+      "versionName": "2.1",
+      "changes": [
         "Modo Local, buscar/favoritos/idioma/subtítulos, control parental, VLC, diseño OpticPlay, licencia firmada"
-    ]}
+      ]
+    }
   ]
 }
