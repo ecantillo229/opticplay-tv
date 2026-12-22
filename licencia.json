@@ -1,8 +1,8 @@
 {
   "datos": {
-    "estado": "activa",
+    "estado": "inactiva",
     "operador": "OpticPlay TV",
-    "emitido": "2026-12-04"
+    "emitido": "2026-12-22"
   },
-  "firma": "wwszS83kz6D3v2XVvyAq2dSAnNYula7ZXKqBQkLLerUdNua2zvQ0s8erCJbzk4H7uxwgfX2aQ6EWGXSXqTzqQw=="
+  "firma": "HV7NqO5YjI6/J2rroj/mVeM5EKhHJ0RNZ1m5pyPVTJkzYFUvbEI0dDcnaWEnlw69A7WFS3YL/6PzQcbd873Vug=="
 }
